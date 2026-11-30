@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ItemHomepage {
   final String name;
@@ -13,15 +13,14 @@ class MyHomePage extends StatelessWidget {
 
   final String npm = "2506618540";
   final String nama = "Vincent";
-  final String kelas = "PBP A"; // TODO: ganti dengan kelasmu
-
+  final String kelas = "PBP B";
   final List<ItemHomepage> items = [
-    ItemHomepage("Lihat Experience", Icons.work, Colors.indigo),
-    ItemHomepage("Lihat Award", Icons.emoji_events, Colors.amber.shade800),
-    ItemHomepage("Tambah Experience", Icons.add_circle, Colors.teal),
-    ItemHomepage("Tambah Award", Icons.star, Colors.deepOrange),
-    ItemHomepage("Logout", Icons.logout, Colors.red),
-  ];
+  ItemHomepage("Lihat Experience", Icons.work, Colors.blue),
+  ItemHomepage("Lihat Award", Icons.emoji_events, Colors.orange),
+  ItemHomepage("Tambah Experience", Icons.add_circle, Colors.green),
+  ItemHomepage("Tambah Award", Icons.star, Colors.purple),
+  ItemHomepage("Logout", Icons.logout, Colors.red),
+];
 
   @override
   Widget build(BuildContext context) {
